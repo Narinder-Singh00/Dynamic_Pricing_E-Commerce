@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Dynamic Pricing Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-area">
+            <div class="logo-icon">⚡</div>
+            <h1>AeroPrice <span class="badge-tech">OS v2.6</span></h1>
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Inventory</a>
+            <a href="#" class="cart-btn">
+                🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <div class="app-container">
+        
+        <aside class="control-sidebar">
+            <div class="sidebar-card">
+                <h3>🛠️ Analysis Control Panel</h3>
+                <p class="subtitle">Simulate live market feeds and scraping vectors.</p>
+                
+                <div class="control-group">
+                    <label for="demand-level">📈 Global Market Demand</label>
+                    <select id="demand-level">
+                        <option value="low">📉 Low Demand (Clearance Logic)</option>
+                        <option value="normal" selected>⚖️ Balanced Demand (Base Price)</option>
+                        <option value="high">🔥 Peak Traffic (Surge +18%)</option>
+                        <option value="extreme">🚀 Viral Trend (Scarcity Multiplier +35%)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="competitor-level">🎯 Competitor Aggressiveness</label>
+                    <select id="competitor-level">
+                        <option value="high-price">Premium Moat (Competitor raised rates)</option>
+                        <option value="normal" selected>Matched Status (Standard baseline)</option>
+                        <option value="undercut">⚠️ Aggressive Undercut (Trigger Match Shield)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="sidebar-card log-container">
+                <h3>📡 Live Market Events</h3>
+                <div id="live-logger" class="log-stream">
+                    <div class="log-entry system">Initializing price parsing pipeline... Ready.</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-title">
+                <h2>Live Dynamic Catalog</h2>
+                <p>Prices scale algorithmically relative to real-time market strain variables and index monitoring metrics.</p>
+            </header>
+
+            <div class="product-grid" id="product-container">
+                </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
